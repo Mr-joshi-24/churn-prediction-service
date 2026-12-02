@@ -1,0 +1,22 @@
+# Data manipulation & numerical computing
+pandas
+numpy
+
+# Machine learning & explainability
+scikit-learn
+xgboost
+shap
+
+# Data visualization
+matplotlib
+seaborn
+
+# API & web dashboard
+fastapi
+uvicorn
+streamlit
+
+# Experiment tracking, serialization & testing
+mlflow
+joblib
+pytest
